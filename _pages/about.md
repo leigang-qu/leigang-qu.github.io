@@ -21,7 +21,7 @@ social: true # includes social icons at the bottom of the page
 
 I am a Postdoctoral Research Fellow at [NExT++](https://www.nextcenter.org/), National University of Singapore (NUS), working with Prof. [Tat-Seng Chua](https://www.chuatatseng.com/). I received my Ph.D. from NUS in 2026, supervised by Prof. [Tat-Seng Chua](https://www.chuatatseng.com/) and mentored by Prof. [Wenjie Wang](https://wenjiewwj.github.io/). Prior to that, I obtained my Master's degree from Shandong University in 2022, supervised by Prof. [Liqiang Nie](https://liqiangnie.github.io/) and mentored by Prof. [Meng Liu](https://mengliu1991.github.io/). I have also interned at ByteDance Seed, working with Dr. [Lu Jiang](http://www.lujiang.info/index.html) and Dr. [Feng Cheng](https://klauscc.github.io/).
 
-My research interests lie in Visual Content Generation, Multimodal Information Retrieval, and Multimodal Large Language Models.
+My research interests lie in World Models, Visual Content Generation, and Multimodal Information Retrieval. My work has received the ACM MM 2022 Best Paper Award and the SIGIR 2021 Best Student Paper Award. I serve as an Area Chair for ACM MM 2026 and a Senior PC member for AAAI 2026, and as a reviewer for top-tier conferences and journals, including TPAMI, TIP, TMM, and TKDE.
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
